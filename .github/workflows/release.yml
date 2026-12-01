@@ -1,0 +1,44 @@
+name: Release
+
+# 打 tag（v*）自动构建安装包并发布 GitHub Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: {}   # 也允许网页手动触发
+
+permissions:
+  contents: write          # 建 Release、传附件
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build & pack
+        run: |
+          npm ci || npm install
+          node scripts/build-client.mjs
+          npm pack --ignore-scripts
+
+      - name: Create Release & upload tarball
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dsh-audiolens-*.tgz \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "${GITHUB_REF_NAME}" \
+            --notes "AudioLens for DSH — 波形/频谱/多通道分轨/选区导出，17 种界面语言。
+
+          安装（预构建包）：
+          dsh plugin add https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/dsh-audiolens-*.tgz
+
+          安装（源码）：
+          dsh plugin add github:${GITHUB_REPOSITORY}
+
+          上游：SimZhou/vscode-audiolens (Apache-2.0)" \
+            --latest

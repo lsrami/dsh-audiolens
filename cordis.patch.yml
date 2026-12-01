@@ -1,0 +1,8 @@
+# dsh-audiolens bundle patch
+#
+# 宿主半：本插件 MVP 阶段无宿主服务（纯客户端 UI + remote.workspaceFiles），
+# 只注册一行加载日志用于诊断。客户端半（lib/client.js）由 package.json 的
+# dsh.client 声明发现，不经此文件。
+- insert:
+    - id: audiolens-host
+      name: 'dsh-audiolens'

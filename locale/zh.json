@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AudioLens 音频查看器",
+    "description": "在工作区中查看音频文件的波形、频谱与播放控制（VS Code 版 AudioLens 的移植）。"
+  }
+}

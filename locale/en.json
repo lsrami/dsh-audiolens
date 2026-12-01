@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AudioLens",
+    "description": "Waveform, spectrogram, and playback inspection for audio files in the workspace. Port of the AudioLens VS Code extension."
+  }
+}

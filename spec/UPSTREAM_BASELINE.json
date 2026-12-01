@@ -1,0 +1,181 @@
+{
+  "upstream_repo": "https://github.com/SimZhou/vscode-audiolens.git",
+  "upstream_commit": "40b4e211920dcb8479c1dd5995b009bcacca1560",
+  "upstream_commit_date": "2026-11-24 19:57:56 +0800",
+  "upstream_version": "1.12.0",
+  "license": "Apache-2.0",
+  "file_count": 34,
+  "total_bytes": 626013,
+  "files": [
+    {
+      "path": "src/upstream/ffmpegWav.ts",
+      "sha256": "ecf5e073837eb79379baf77b470f35410f0adb0e82fda58f8d3c81cf9b534906",
+      "bytes": 1914
+    },
+    {
+      "path": "src/upstream/shared/analysis.ts",
+      "sha256": "75d42d34af7a3cc71a61b6dd8007974290fb7300307f6e9574d7212c876fd106",
+      "bytes": 9341
+    },
+    {
+      "path": "src/upstream/shared/protocol.ts",
+      "sha256": "df4ebc71006156731bf3ae7320150d8259f2f286a2c5135ac2637717b072ab13",
+      "bytes": 4257
+    },
+    {
+      "path": "src/upstream/shared/spectrogramAppearance.ts",
+      "sha256": "cb17ffa6db72c84b69b8baa9b73a08279a6820ebd46b2ffafb0a06e19b455978",
+      "bytes": 1421
+    },
+    {
+      "path": "src/upstream/webview/analysisWorker.ts",
+      "sha256": "32a1d2b92bf753b181d7b0db4e1ab1746bbd9fbb76a5792664fa1eb4898ab7d9",
+      "bytes": 29766
+    },
+    {
+      "path": "src/upstream/webview/app.ts",
+      "sha256": "27175cfd6be06a3e2a1060415ee2dbd5f8896fc92e7168965c42b82dc4a7f0a6",
+      "bytes": 273817
+    },
+    {
+      "path": "src/upstream/webview/audioFacts.ts",
+      "sha256": "5171b81d5821095fe185df3ffbf7abbf83a18529a72ed3cb4aab19179f6b8bad",
+      "bytes": 31061
+    },
+    {
+      "path": "src/upstream/webview/dom.ts",
+      "sha256": "bb94e3dcddd10e086a284204943e87cfa6977166b60587beaf223cdc1fc26712",
+      "bytes": 1598
+    },
+    {
+      "path": "src/upstream/webview/i18n/index.ts",
+      "sha256": "1bf6e585f5856fa95d7d0bbd77f6a37eecc90cacd91c48f6602f859f7e1d25bd",
+      "bytes": 2649
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/de.ts",
+      "sha256": "5ee67e195f39d35aa343e723ced387d875bd8ff25c7a4d03c0fb859eb6002470",
+      "bytes": 9314
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/en.ts",
+      "sha256": "c61dc73ce6a995cd8c94e0a91ce7175357c9371863e245f579c9d664fef0cc51",
+      "bytes": 12192
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/es.ts",
+      "sha256": "6053fdfd984e69d922f5a2c6d3811928fbec05116239be564af8ceb6fc7ed5e2",
+      "bytes": 9467
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/fr.ts",
+      "sha256": "79b0572f88923f83eafb8a1c4b50c6a63170208d48da29a60cba2f866048c830",
+      "bytes": 9735
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/id.ts",
+      "sha256": "1845b3f6bc91a396d8ad566b9d6c4ce3a9607085d33902ab666ca03a202710e7",
+      "bytes": 8758
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/it.ts",
+      "sha256": "3a9cace8be30b2d0d9e1fa318aa23de557dc2953d83f666074d49e220df86f95",
+      "bytes": 9364
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/ja.ts",
+      "sha256": "c97e3f7efe5f44226817817adb1c8d89d5ca3c0ddc52dbcc8e52d2f4c130f52b",
+      "bytes": 14751
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/ko.ts",
+      "sha256": "5eac3be998b827594279ebaaeaa0b422fb81b7e9daee5f955f638b5ac97b9f3e",
+      "bytes": 9656
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/nl.ts",
+      "sha256": "887b7b8a6685f0c10a9315fe82efe2e3a846d362c100c3f05ae630aa1d225c1a",
+      "bytes": 8943
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/no.ts",
+      "sha256": "63ce897628e5965b27668b17f4e6cc6edc85cd535de49e8c9e1c5da983acc704",
+      "bytes": 8718
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/pl.ts",
+      "sha256": "55067eba9157365465bb04f6699bb6d44d001f91506b5317a5ab302af674dbec",
+      "bytes": 9309
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/pt.ts",
+      "sha256": "28d61c85a628f81cfb14ee72a73f6310cd26ff4f205e096c5b31f6c976dc058d",
+      "bytes": 9310
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/ru.ts",
+      "sha256": "ae0eddc728ddbfa64bc333cc9a240ea27b4715146aefc5ea24e1e43add837744",
+      "bytes": 12625
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/tr.ts",
+      "sha256": "58ce45e6b003c49c85c02181d83c88b919c25609372b1fc39306ed0ffbd642bc",
+      "bytes": 9227
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/vi.ts",
+      "sha256": "5f0d8033fe7ee7e78943b7f13b790b58e45bd0e0d29ab8e8b12bf60d1cf2cfdf",
+      "bytes": 9933
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/zh-CN.ts",
+      "sha256": "1c22a4e27718e018f91d14eda3145d4ed7a44b48fbf9d9ebf55aee0ec1083015",
+      "bytes": 12103
+    },
+    {
+      "path": "src/upstream/webview/i18n/locales/zh-TW.ts",
+      "sha256": "3d31053707152faa729b668f857073c7af872f3329fa51009cf25abbf0e555d9",
+      "bytes": 8848
+    },
+    {
+      "path": "src/upstream/webview/i18n/types.ts",
+      "sha256": "4c8ae7dea63456319399f5072dfb5b8f838e157fbe722f140100ce686fcd32e0",
+      "bytes": 5265
+    },
+    {
+      "path": "src/upstream/webview/main.ts",
+      "sha256": "ec140eb0bf2b08009abe29d9a06218bec6ed35a9e4f336f86d3eff29da6922b0",
+      "bytes": 994
+    },
+    {
+      "path": "src/upstream/webview/pcm.ts",
+      "sha256": "421ad06323e4497aa09f629ca567babd741d69e1f4136bb1a211e1288bac6f0c",
+      "bytes": 10083
+    },
+    {
+      "path": "src/upstream/webview/playback.ts",
+      "sha256": "fd4838336aec6e6dbc109f79ecd813fa542c4533ca776586db14e01027f1ddc0",
+      "bytes": 226
+    },
+    {
+      "path": "src/upstream/webview/styles.ts",
+      "sha256": "66a128627548ac59479d027f090042598afbff51d7b66d9847c37ef6c49a8685",
+      "bytes": 37620
+    },
+    {
+      "path": "src/upstream/webview/timelineInteraction.ts",
+      "sha256": "5591bdf0c15105e7098cde82eacba552dd2e5631401e800da002988bda04a652",
+      "bytes": 2587
+    },
+    {
+      "path": "src/upstream/webview/timelinePlayhead.ts",
+      "sha256": "85328f9488555d5ae4d20cd18db7bdfe081083d37efde756279b1c12d156f722",
+      "bytes": 3475
+    },
+    {
+      "path": "src/upstream/webview/view.ts",
+      "sha256": "13b776eb8cc43f4cd81309c3477da4eefd5660a8f006ea729c03acd14db4fc55",
+      "bytes": 37686
+    }
+  ]
+}

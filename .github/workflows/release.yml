@@ -35,7 +35,7 @@ jobs:
             --notes "AudioLens for DSH — 波形/频谱/多通道分轨/选区导出，17 种界面语言。
 
           安装（预构建包）：
-          dsh plugin add https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/dsh-audiolens-*.tgz
+          dsh plugin add https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/dsh-audiolens-${GITHUB_REF_NAME#v}.tgz
 
           安装（源码）：
           dsh plugin add github:${GITHUB_REPOSITORY}

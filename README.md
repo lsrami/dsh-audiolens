@@ -1,5 +1,7 @@
 # dsh-audiolens
 
+English | [中文](README.zh-CN.md)
+
 [AudioLens](https://github.com/SimZhou/vscode-audiolens) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — a workspace audio viewer in the right sidebar: waveforms, spectrograms, per-channel tracks, selection export, and 17 UI languages.
 
 > Port of the AudioLens VS Code extension (upstream @ `40b4e211`, Apache-2.0). The upstream rendering layer (34 files, 15k lines) is reused **unmodified** — all adaptation lives in `src/adapter/`.
@@ -7,7 +9,7 @@
 ## Install
 
 ```sh
-dsh plugin add github:<owner>/dsh-audiolens
+dsh plugin add github:lsrami/dsh-audiolens
 # or, once published:
 dsh plugin add dsh-audiolens
 ```

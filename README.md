@@ -1,52 +1,52 @@
 # dsh-audiolens
 
-English | [中文](README.zh-CN.md)
+[English](README.en.md) | 中文
 
-[AudioLens](https://github.com/SimZhou/vscode-audiolens) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — a workspace audio viewer in the right sidebar: waveforms, spectrograms, per-channel tracks, selection export, and 17 UI languages.
+[AudioLens](https://github.com/SimZhou/vscode-audiolens) 的 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 移植版 —— 右侧边栏的工作区音频查看器：波形、频谱、多通道分轨、选区导出，支持 17 种界面语言。
 
-> Port of the AudioLens VS Code extension (upstream @ `40b4e211`, Apache-2.0). The upstream rendering layer (34 files, 15k lines) is reused **unmodified** — all adaptation lives in `src/adapter/`.
+> 上游（VS Code 扩展，`40b4e211`，Apache-2.0）的渲染层（34 个文件、约 1.5 万行）**零修改**复用，全部 DSH 适配都在 `src/adapter/`。
 
-## Install
+## 安装
 
 ```sh
 dsh plugin add github:lsrami/dsh-audiolens
-# or, once published:
+# 或发布 npm 后：
 dsh plugin add dsh-audiolens
 ```
 
-> Git installs run the `prepare` build script; pnpm ≥10 asks you to allow it once in the profile's `pnpm-workspace.yaml` (`allowBuilds: dsh-audiolens: true`).
+> 从 GitHub 源码安装会执行 `prepare` 构建脚本；pnpm ≥10 会在 profile 的 `pnpm-workspace.yaml` 里要求一次性授权（`allowBuilds: dsh-audiolens: true`）。
 
-Restart DSH, then: right sidebar → **+** → **Workspace files** → double-click any audio file (`.wav .mp3 .flac .ogg .opus .m4a .pcm .raw`).
+重启 DSH 后：右侧边栏 → **+** → **Workspace files** → 双击任意音频文件（`.wav .mp3 .flac .ogg .opus .m4a .pcm .raw`）。
 
-## Features
+## 功能
 
-- Waveform + spectrogram (multi-view, zoom, selection)
-- Per-channel tracks (mute/solo/gain/pan, 6+ channels verified)
-- Selection analysis + play-selection loop
-- Export selection as WAV; download whole file (byte-identical, sha256-verified)
-- Raw PCM parameterized loading; WAV header inspection
-- Large files: chunked reads past the 32 MB single-read cap (41 MB verified)
-- Language selector in the toolbar (17 locales, English by default)
+- 波形 + 频谱（多视图、缩放、选区）
+- 多通道分轨（静音/独奏/增益/声像，已验证 6 通道）
+- 选区分析 + 选区循环播放
+- 选区导出 WAV；整文件下载（字节级一致，sha256 校验）
+- raw PCM 参数化加载；WAV 头部检查
+- 大文件：超过 32MB 单次读取上限自动分块（已验证 41MB）
+- 工具栏语言选择器（17 种语言，默认英文）
 
-Not ported (by scope): Kaldi wav-ark, ffmpeg transcode fallback for m4a/aac, GB-scale streaming analysis, VS Code hover path links.
+未移植（明确范围外）：Kaldi wav-ark、m4a/aac 的 ffmpeg 转码回退、GB 级流式分析、VS Code hover 路径链接。
 
-## Development
+## 开发
 
 ```sh
 npm install                     # esbuild + playwright-core
-node scripts/build-client.mjs   # rebuild lib/client.js
-npm test                        # 14 self-contained unit tests
+node scripts/build-client.mjs   # 重建 lib/client.js
+npm test                        # 14 个自包含单元测试
 ```
 
-The client bundle is hand-written to the DSH module-loader format (`window.__ModuleLoader__.load({ id, factory })`); React is external, provided by the DSH runtime.
+客户端 bundle 手写为 DSH 模块加载器格式（`window.__ModuleLoader__.load({ id, factory })`）；React 为 external，由 DSH 运行时提供。
 
-`dev-assets/` holds machine-specific verification harnesses used during the port; see its README.
+`dev-assets/` 存放移植期间使用的开发机验证工具，见其 README。
 
-## Attribution
+## 致谢
 
-Upstream: [SimZhou/vscode-audiolens](https://github.com/SimZhou/vscode-audiolens) (Apache-2.0).
-This port adapts its webview to the DSH client environment; see `spec/SPEC.md` for the full extension-point mapping and frozen upstream baseline.
+上游：[SimZhou/vscode-audiolens](https://github.com/SimZhou/vscode-audiolens)（Apache-2.0）。
+本移植将其 webview 适配到 DSH 客户端环境；完整的扩展点映射与冻结的上游基线见 `spec/SPEC.md`。
 
-## License
+## 许可证
 
 Apache-2.0
